@@ -14,7 +14,7 @@
 
 - HTML, CSS, JavaScript  
 - Visual Studio Code
-- GIT and GITHUB
+- Github
 
 ## Live Demo
 
@@ -28,8 +28,8 @@ Follow the link above to open online version
 ## Author
 
 - GitHub: [@SergSkol](https://github.com/SergSkol)
-- Twitter: [@sps676](https://twitter.com/sps676)
-- LinkedIn: [LinkedIn](https://www.linkedin.com/in/sergiy-shkolnik-7801a53/)
+- Telegram: [@sergskol](https://t.me/sergskol)
+- LinkedIn: [LinkedIn](https://www.linkedin.com/in/sergskol/)
 
 ## 🤝 Contributing
 

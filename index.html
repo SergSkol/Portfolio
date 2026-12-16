@@ -5,187 +5,307 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sergiy Shkolnik — Computer Scientist and Full-Stack Software Developer. Explore recent web applications, technical skills, and contact details.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <title>Sergiy's Portfolio</title>
+    <title>Sergiy Shkolnik — Software Developer Portfolio</title>
   </head>
 
   <body>
-    <div class="body-background">
-      <nav class="toolbar">
-        <a href="#" class="logo">Welcome</a>
-        <a class="menu-icon fa fa-bars" id="menuIcon"></a>
+    <header class="site-header">
+      <nav class="toolbar" aria-label="Mobile navigation bar">
+        <a href="#home" class="logo">Sergiy<span class="brand-dot">.</span></a>
+        <button
+          type="button"
+          class="menu-icon"
+          id="menuIcon"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="menuBox"
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
       </nav>
 
-      <nav class="menu-box" id="menuBox">
-        <a class="close-icon fa fa-times" id="closeIcon"></a>
-        <ul class="nobull">
+      <nav class="menu-box" id="menuBox" aria-label="Mobile navigation menu" aria-hidden="true">
+        <button type="button" class="close-icon" id="closeIcon" aria-label="Close navigation menu">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+        <ul class="nobull menu-list">
           <li class="menu-item"><a href="#home">Home</a></li>
-          <li class="menu-item"><a href="#portfolio">Porfolio</a></li>
+          <li class="menu-item"><a href="#portfolio">Portfolio</a></li>
           <li class="menu-item"><a href="#about">About</a></li>
           <li class="menu-item"><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-      <!-- Desktop menu -->
-      <nav class="top-menu">
-        <a href="#home" class="menu-home">Home</a>
-        <a href="#portfolio" class="menu-portfolio">Porfolio</a>
-        <a href="#about" class="menu-about">About</a>
-        <a href="#contact" class="menu-contact">Contact</a>
+
+      <nav class="top-menu" aria-label="Primary navigation">
+        <div class="nav-inner">
+          <a href="#home" class="nav-brand">Sergiy<span class="brand-dot">.</span></a>
+          <div class="nav-links">
+            <a href="#home" class="menu-link">Home</a>
+            <a href="#portfolio" class="menu-link">Portfolio</a>
+            <a href="#about" class="menu-link">About</a>
+            <a href="#contact" class="menu-link">Contact</a>
+          </div>
+        </div>
       </nav>
+    </header>
 
+    <main class="body-background">
+      <!-- HERO -->
       <section class="headline" id="home">
-        <h1 class="headline-top1">Hey there. I'm Sergiy</h1>
-        <h1 class="headline-top2">I'm a software developer</h1>
-        <p class="headline-text">
-          I can help you build a product,
-          feature or website. Look through
-          some of my work and experience!
-          <br>
-          If you like what you see and have
-          a project you need coded,
-          dont hestiate to contact me.
-        </p>
-        <ul class="nobull links">
-          <li>
-            <a class="social fa-brands fa-twitter" href="http://twitter.com/sps676" target="_blank"></a>
-          </li>
-          <li>
-            <a class="social fa-brands fa-linkedin" href="https://www.linkedin.com/in/sergskol/" target="_blank"></a>
-          </li>
-          <li>
-            <a class="social fa-brands fa-github" href="https://github.com/SergSkol" target="_blank"></a>
-          </li>
-        </ul>
+        <div class="hero-content">
+          <span class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            Full-Stack Software Developer
+          </span>
+          <h1 class="hero-title">
+            <span class="headline-top1">Hey there. I'm Sergiy</span>
+            <span class="headline-top2">Computer Scientist &amp; Software Developer</span>
+          </h1>
+          <p class="headline-text">
+            I can help you build a product, feature, or website. Look through
+            some of my work and experience! If you like what you see and have
+            a project you need coded, don't hesitate to contact me.
+          </p>
 
-        <p class="button-normal">
-          <a href="#about">
-            <img src="./img/button-normal.png" alt="normal button">
-          </a>
-        </p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn-primary">Explore Works</a>
+            <a href="#contact" class="btn-secondary">Get in Touch</a>
+          </div>
+
+          <ul class="nobull links" aria-label="Social links">
+            <li>
+              <a class="social" href="https://github.com/SergSkol" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0.297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="social" href="https://www.linkedin.com/in/sergskol/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="social" href="https://t.me/sergskol" target="_blank" rel="noopener noreferrer" aria-label="Telegram profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+
+          <div class="button-normal">
+            <a href="#portfolio" class="scroll-down-btn" aria-label="Scroll to recent works">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </a>
+          </div>
+        </div>
       </section>
 
       <!-- WORKS -->
-      <h2 class="my-recent-works" id="portfolio">My Recent Works</h2>
-      <section class="indicator">
-        <img src="./img/Indicator.png" alt="indicator">
+      <section class="works-section" id="portfolio">
+        <div class="section-header">
+          <span class="section-eyebrow">Selected Projects</span>
+          <h2 class="my-recent-works">My Recent Works</h2>
+          <div class="section-indicator" aria-hidden="true"></div>
+        </div>
+
+        <div class="work-container" id="workContainer"></div>
       </section>
 
-      <section class="work-container">
-      </section>
-      
-      <section class="modal-work-container">
-      </section>
-      
+      <div
+        class="modal-work-container hide"
+        id="modalContainer"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+        aria-hidden="true"
+      ></div>
+
       <!-- ABOUT ME -->
-      <section class="about-me" id="about">
-        <h2 class="about-me-title">About me</h2>
-        <p class="about-me-text">
-          <strong>Full-stack Software Developer | Java, JavaScript, React, Redux, Ruby on Rails
-          </strong>
-          <br>
-          I'm a multi-skilled full-stack software developer with a deep understanding of 
-          business processes and an analytical mindset.
-          <br>
-          Passionate about ideating, conceptualizing, and producing consumer-centric products. 
-          As well as B2B technology and technology-enabled products. Open for exploring exciting 
-          full-stack development opportunities in startups as well as large-scale companies.
-          <br>
-          I am a dynamic and result-oriented team player. My ability to adapt quickly to 
-          changing environments allows me to perform at the highest level 
-          within very demanding circumstances.
-        </p>
-        <a class="resume-button" href="./assets/Resume Sergiy Shkolnik.pdf" download="Resume Sergiy Shkolnik.pdf" target="_blank">Get My Resume</a>
-      </section>
-
-      <section class="about-container">
-        <div class="about-item">
-          <img class="about-icon" src="./img/langs.png" alt="languages">
-          <h2 class="about-header">Languages</h2>
-          <ul class="about-tags nobull">
-            <li class="about-tag">HTML/CSS</li>
-            <li class="about-tag">JavaScript</li>
-            <li class="about-tag">SQL</li>
-            <li class="about-tag">Ruby</li>
-          </ul>
+      <section class="about-section" id="about">
+        <div class="about-me">
+          <span class="section-eyebrow">Background &amp; Stack</span>
+          <h2 class="about-me-title">About Me</h2>
+          <p class="about-me-lead">
+            Full-stack Software Developer | JavaScript, React, Redux, Ruby on Rails, Python, SQL, HTML/CSS
+          </p>
+          <p class="about-me-text">
+            I'm a multi-skilled full-stack software developer with a deep understanding of
+            business processes and an analytical mindset. Passionate about ideating, conceptualizing,
+            and producing consumer-centric products as well as B2B technology and technology-enabled
+            solutions. Open for exploring exciting full-stack development opportunities in startups
+            as well as large-scale companies.
+          </p>
+          <p class="about-me-text">
+            I am a dynamic and result-oriented team player. My ability to adapt quickly to
+            changing environments allows me to perform at the highest level
+            within demanding circumstances.
+          </p>
+          <a
+            class="resume-button"
+            href="./assets/Resume Sergiy Shkolnik.pdf"
+            download="Resume Sergiy Shkolnik.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Get My Resume
+          </a>
         </div>
 
-        <div class="about-item">
-          <img class="about-icon" src="./img/frameworks.png" alt="frameworks">
-          <h2 class="about-header">Frameworks</h2>
-          <ul class="about-tags nobull">
-            <li class="about-tag">Bootstrap</li>
-            <li class="about-tag">Node.js</li>
-            <li class="about-tag">React</li>
-            <li class="about-tag">Redux</li>
-            <li class="about-tag">Ruby on Rails</li>
-          </ul>
-        </div>
+        <div class="about-container">
+          <div class="about-item">
+            <div class="about-icon-wrap">
+              <img class="about-icon" src="./img/langs.png" alt="Programming languages icon">
+            </div>
+            <h3 class="about-header">Languages</h3>
+            <ul class="about-tags nobull">
+              <li class="about-tag">HTML/CSS</li>
+              <li class="about-tag">JavaScript</li>
+              <li class="about-tag">SQL</li>
+              <li class="about-tag">Ruby</li>
+              <li class="about-tag">Python</li>
+            </ul>
+          </div>
 
-        <div class="about-item">
-          <img class="about-icon" src="./img/skills.png" alt="skills">
-          <h2 class="about-header">Skills</h2>
-          <ul class="about-tags nobull">
-            <li class="about-tag">GitHub</li>
-            <li class="about-tag">VSCode</li>
-            <li class="about-tag">Pair-Programming</li>
-            <li class="about-tag">Problem Solving</li>
-          </ul>
+          <div class="about-item">
+            <div class="about-icon-wrap">
+              <img class="about-icon" src="./img/frameworks.png" alt="Frameworks icon">
+            </div>
+            <h3 class="about-header">Frameworks</h3>
+            <ul class="about-tags nobull">
+              <li class="about-tag">Bootstrap</li>
+              <li class="about-tag">Node.js</li>
+              <li class="about-tag">React</li>
+              <li class="about-tag">Redux</li>
+              <li class="about-tag">Ruby on Rails</li>
+            </ul>
+          </div>
+
+          <div class="about-item">
+            <div class="about-icon-wrap">
+              <img class="about-icon" src="./img/skills.png" alt="Developer skills icon">
+            </div>
+            <h3 class="about-header">Skills</h3>
+            <ul class="about-tags nobull">
+              <li class="about-tag">GitHub</li>
+              <li class="about-tag">VSCode</li>
+              <li class="about-tag">Pair Programming</li>
+              <li class="about-tag">Problem Solving</li>
+            </ul>
+          </div>
         </div>
       </section>
 
       <!-- CONTACTS -->
       <section class="contact-me" id="contact">
-        <h2 class="contact-me-text">I'm always interested in hearing about new projects,
-          so if you'd like to chat please get in touch.
-        </h2>
-      
-        <form class="contact-me-form" action="https://formspree.io/f/mdojgjjo" method="post">
-          <ul class="nobull input-list">
-            <li class="input-container">
-              <label class="input-name-lbl" for="name">Full name</label>
-              <input class="input-name input-field" type="text" id="name" name="user_name" placeholder="Full name" required
-                maxlength="30" />
-            </li>
-            <li class="input-container">
-              <label class="input-email-lbl" for="email">Email</label>
-              <input class="input-email  input-field" type="email" id="email" name="email" placeholder="Email address" required />
-            </li>
-            <li class="input-container">
-              <label class="input-msg-lbl" for="msg">Message</label>
-              <textarea class="input-msg  input-field" id="msg" name="user_message" placeholder="Enter text here" required
-                maxlength="500"></textarea>
-            </li>
-            <li>
-              <button class="intouch-button" type="submit">Get in touch</button>
-              <p class="contact-form-error"></p>
-            </li>
-          </ul>
-        </form>
+        <div class="contact-card">
+          <div class="contact-intro">
+            <span class="section-eyebrow">Let's Collaborate</span>
+            <h2 class="contact-me-text">
+              I'm always interested in hearing about new projects,
+              so if you'd like to chat please get in touch.
+            </h2>
+            <p class="contact-direct">
+              Prefer direct email? Reach out at
+              <a href="mailto:sps676@gmail.com">sps676@gmail.com</a>
+            </p>
+          </div>
+
+          <form class="contact-me-form" action="https://formspree.io/f/mdojgjjo" method="post">
+            <ul class="nobull input-list">
+              <li class="input-container">
+                <label class="input-label" for="name">Full name</label>
+                <input
+                  class="input-name input-field"
+                  type="text"
+                  id="name"
+                  name="user_name"
+                  placeholder="Full name"
+                  required
+                  maxlength="50"
+                >
+              </li>
+              <li class="input-container">
+                <label class="input-label" for="email">Email address</label>
+                <input
+                  class="input-email input-field"
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Email address"
+                  required
+                >
+              </li>
+              <li class="input-container">
+                <label class="input-label" for="msg">Message</label>
+                <textarea
+                  class="input-msg input-field"
+                  id="msg"
+                  name="user_message"
+                  placeholder="Enter text here"
+                  required
+                  maxlength="500"
+                ></textarea>
+              </li>
+              <li class="form-actions">
+                <button class="intouch-button" type="submit">Get in touch</button>
+                <p class="contact-form-error" role="alert" aria-live="polite"></p>
+              </li>
+            </ul>
+          </form>
+        </div>
       </section>
-    </div>
-    
+    </main>
+
     <footer class="footer-cont">
-      <ul class="nobull links">
-        <li>
-          <a class="social fa-brands fa-twitter" href="http://twitter.com/sps676" target="_blank"></a>
-        </li>
-        <li>
-          <a class="social fa-brands fa-linkedin" href="https://www.linkedin.com/in/sergskol/" target="_blank"></a>
-        </li>
-        <li>
-          <a class="social fa-brands fa-github" href="https://github.com/SergSkol" target="_blank"></a>
-        </li>
-      </ul>
-      <section class="email">
-        <p>sps676@gmail.com</p>
-      </section>
+      <div class="footer-inner">
+        <ul class="nobull links" aria-label="Footer social links">
+          <li>
+            <a class="social" href="https://github.com/SergSkol" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0.297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="social" href="https://www.linkedin.com/in/sergskol/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="social" href="https://t.me/sergskol" target="_blank" rel="noopener noreferrer" aria-label="Telegram profile">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+        <div class="email">
+          <a href="mailto:sps676@gmail.com">sps676@gmail.com</a>
+        </div>
+        <p class="footer-copy">&copy; Sergiy Shkolnik</p>
+      </div>
     </footer>
 
     <script src="./script/main.js"></script>
-
   </body>
 </html>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" fill="none">
+  <rect width="1200" height="590" rx="18" fill="#F5F7FB"/>
+  <path d="M0 18A18 18 0 0 1 18 0h1164a18 18 0 0 1 18 18v55H0V18Z" fill="#FFFFFF"/>
+  <path d="M0 72.5h1200" stroke="#E8ECF3"/>
+  <rect x="72" y="19" width="34" height="34" rx="11" fill="#4668E8"/>
+  <path d="M82 28h14v16H82zM85 25v6m8-6v6" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <text x="117" y="42" fill="#17233B" font-family="Arial,sans-serif" font-size="17" font-weight="700">Supply Calendar</text>
+  <rect x="991" y="22" width="136" height="30" rx="15" fill="#EDF1FF"/>
+  <circle cx="1008" cy="37" r="5" fill="#4668E8"/>
+  <text x="1020" y="41" fill="#425FC9" font-family="Arial,sans-serif" font-size="11" font-weight="700">Administrator</text>
+  <text x="72" y="119" fill="#7383B6" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.7">WORKSPACE</text>
+  <text x="72" y="158" fill="#17233B" font-family="Arial,sans-serif" font-size="34" font-weight="700">Supply dashboard</text>
+  <text x="72" y="182" fill="#758198" font-family="Arial,sans-serif" font-size="13">Manage supplies and track every step.</text>
+  <text x="82" y="230" fill="#4668E8" font-family="Arial,sans-serif" font-size="13" font-weight="700">Calendar</text>
+  <text x="181" y="230" fill="#8590A3" font-family="Arial,sans-serif" font-size="13" font-weight="700">Supplies</text>
+  <text x="279" y="230" fill="#8590A3" font-family="Arial,sans-serif" font-size="13" font-weight="700">Templates</text>
+  <text x="387" y="230" fill="#8590A3" font-family="Arial,sans-serif" font-size="13" font-weight="700">User management</text>
+  <path d="M78 246h78" stroke="#4668E8" stroke-width="2"/>
+  <rect x="72" y="259" width="1056" height="291" rx="14" fill="white" stroke="#E9EDF4"/>
+  <text x="96" y="292" fill="#17233B" font-family="Arial,sans-serif" font-size="19" font-weight="700">Supply calendar</text>
+  <text x="96" y="312" fill="#758198" font-family="Arial,sans-serif" font-size="12">Steps are arranged by their scheduled date.</text>
+  <rect x="651" y="276" width="151" height="35" rx="8" fill="#FCFDFF" stroke="#E1E6EF"/>
+  <text x="665" y="298" fill="#46536A" font-family="Arial,sans-serif" font-size="11">01/06/2026</text>
+  <text x="811" y="298" fill="#9AA4B6" font-family="Arial,sans-serif" font-size="12">—</text>
+  <rect x="830" y="276" width="151" height="35" rx="8" fill="#FCFDFF" stroke="#E1E6EF"/>
+  <text x="844" y="298" fill="#46536A" font-family="Arial,sans-serif" font-size="11">30/06/2026</text>
+  <rect x="992" y="276" width="112" height="35" rx="8" fill="#FCFDFF" stroke="#E1E6EF"/>
+  <text x="1017" y="298" fill="#46536A" font-family="Arial,sans-serif" font-size="11" font-weight="700">Status (3)</text>
+  <rect x="73" y="326" width="1054" height="39" fill="#E6F0FA"/>
+  <path d="M73 365h1054" stroke="#D8E0E9"/>
+  <g fill="#19283B" font-family="Arial,sans-serif" font-size="10" font-weight="700">
+    <text x="91" y="350">TITLE</text><text x="211" y="350">PRODUCT</text><text x="330" y="350">QTY</text><text x="386" y="350">COUNTRY</text><text x="475" y="350">STATUS</text>
+  </g>
+  <text x="735" y="350" fill="#19283B" font-family="Arial,sans-serif" font-size="10" font-weight="700">DATES</text>
+  <rect x="73" y="365" width="1054" height="34" fill="#DCEAF7"/>
+  <g fill="#34425D" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">
+    <text x="558" y="387">01/06</text><text x="630" y="387">02/06</text><text x="702" y="387">03/06</text><text x="774" y="387">04/06</text><text x="846" y="387">05/06</text><text x="918" y="387">06/06</text><text x="990" y="387">07/06</text><text x="1062" y="387">08/06</text>
+  </g>
+  <g stroke="#D8E0E9">
+    <path d="M73 399h1054M73 449h1054M73 499h1054"/>
+    <path d="M73 326v224M196 326v224M315 326v224M367 326v224M455 326v224M535 326v224M607 365v185M679 365v185M751 365v185M823 365v185M895 365v185M967 365v185M1039 365v185M1111 326v224"/>
+  </g>
+  <g fill="#33415C" font-family="Arial,sans-serif" font-size="10">
+    <text x="91" y="422" font-weight="700">Northline</text><text x="211" y="422">Packaging</text><text x="334" y="422">1,200</text><text x="386" y="422">Germany</text>
+    <text x="91" y="472" font-weight="700">Atlas Foods</text><text x="211" y="472">Olive oil</text><text x="334" y="472">480</text><text x="386" y="472">Greece</text>
+    <text x="91" y="522" font-weight="700">Morrow Labs</text><text x="211" y="522">Glass bottles</text><text x="334" y="522">2,000</text><text x="386" y="522">France</text>
+  </g>
+  <rect x="464" y="409" width="65" height="26" rx="13" fill="#E8F7EF"/><text x="480" y="426" fill="#22805D" font-family="Arial,sans-serif" font-size="9" font-weight="700">Open</text>
+  <rect x="464" y="459" width="65" height="26" rx="13" fill="#FFF5E3"/><text x="479" y="476" fill="#B2761C" font-family="Arial,sans-serif" font-size="9" font-weight="700">Draft</text>
+  <rect x="464" y="509" width="65" height="26" rx="13" fill="#EDF1FF"/><text x="479" y="526" fill="#425FC9" font-family="Arial,sans-serif" font-size="9" font-weight="700">Closed</text>
+  <rect x="613" y="405" width="66" height="32" rx="5" fill="#DFF3E4"/><text x="621" y="425" fill="#34425D" font-family="Arial,sans-serif" font-size="9" font-weight="600">Production</text>
+  <rect x="757" y="405" width="66" height="32" rx="5" fill="#DCEEFF"/><text x="766" y="425" fill="#34425D" font-family="Arial,sans-serif" font-size="9" font-weight="600">Dispatch</text>
+  <rect x="685" y="455" width="66" height="32" rx="5" fill="#FFF1CC"/><text x="696" y="475" fill="#34425D" font-family="Arial,sans-serif" font-size="9" font-weight="600">Inspection</text>
+  <rect x="829" y="505" width="66" height="32" rx="5" fill="#FCE1E4"/><text x="839" y="525" fill="#34425D" font-family="Arial,sans-serif" font-size="9" font-weight="600">Delivery</text>
+</svg>
