@@ -162,7 +162,7 @@ img {
   gap: 16px;
 }
 
-.menu-item a {
+.menu-drawer-link {
   display: inline-block;
   font-family: "Plus Jakarta Sans", Inter, sans-serif;
   text-decoration: none;
@@ -173,7 +173,7 @@ img {
   transition: color var(--transition), transform var(--transition);
 }
 
-.menu-item a:hover {
+.menu-drawer-link:hover {
   color: var(--accent);
   transform: translateX(6px);
 }
@@ -276,7 +276,12 @@ img {
   border-radius: var(--radius-sm);
   text-decoration: none;
   cursor: pointer;
-  transition: transform var(--transition), box-shadow var(--transition), background-color var(--transition), border-color var(--transition), color var(--transition);
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition),
+    background-color var(--transition),
+    border-color var(--transition),
+    color var(--transition);
 }
 
 .btn-primary,
@@ -287,6 +292,14 @@ img {
   color: #fff;
   border: 1px solid var(--accent);
   box-shadow: 0 4px 14px rgb(5 150 105 / 24%);
+}
+
+.work-card-button {
+  width: 100%;
+}
+
+.resume-button {
+  margin-top: 12px;
 }
 
 .btn-primary:hover,
@@ -339,7 +352,11 @@ img {
   color: var(--ink-secondary);
   text-decoration: none;
   box-shadow: var(--shadow-sm);
-  transition: color var(--transition), border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+  transition:
+    color var(--transition),
+    border-color var(--transition),
+    transform var(--transition),
+    box-shadow var(--transition);
 }
 
 .social:hover {
@@ -496,9 +513,7 @@ img {
   line-height: 1.55;
   color: var(--ink-secondary);
   margin: 0 0 16px;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
+  max-height: 3.1em;
   overflow: hidden;
 }
 
@@ -523,10 +538,6 @@ img {
 
 .work-card-footer {
   margin-top: auto;
-}
-
-.work-card-button {
-  width: 100%;
 }
 
 /* Modal */
@@ -704,10 +715,6 @@ img {
   margin: 0 0 16px;
 }
 
-.resume-button {
-  margin-top: 12px;
-}
-
 .about-container {
   display: grid;
   grid-template-columns: 1fr;
@@ -810,13 +817,13 @@ img {
   margin: 0;
 }
 
-.contact-direct a {
+.contact-email-link {
   color: var(--accent);
   font-weight: 600;
   text-decoration: none;
 }
 
-.contact-direct a:hover {
+.contact-email-link:hover {
   text-decoration: underline;
 }
 
@@ -899,14 +906,14 @@ img {
   text-align: center;
 }
 
-.email a {
+.footer-email-link {
   font-size: 0.98rem;
   font-weight: 500;
   color: var(--ink-secondary);
   text-decoration: none;
 }
 
-.email a:hover {
+.footer-email-link:hover {
   color: var(--accent);
 }
 
